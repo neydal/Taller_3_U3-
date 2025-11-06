@@ -1,0 +1,10 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="text-center mt-5">
+    <h1 class="display-4">¡Welcome!</h1>
+    <h2>Bienvenido, <strong>@ViewBag.FullName</strong>!</h2>
+    <p>Has iniciado sesión correctamente.</p>
+    <a asp-controller="Login" asp-action="Logout" class="btn btn-danger">Cerrar Sesión</a>
+</div>

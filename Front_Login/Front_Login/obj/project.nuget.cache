@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "TbuBtlpoTdg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Front_Login.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sebjo\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

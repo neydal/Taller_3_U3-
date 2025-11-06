@@ -1,0 +1,25 @@
+﻿@model List<Front_Login.Models.Usuario>
+<h2>Usuarios</h2>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Nombres</th>
+            <th>Apellidos</th>
+            <th>Email</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var usuario in Model)
+{
+                <tr>
+                    <td>@usuario.IdUsuario</td>
+                    <td>@(usuario.NombreUsuario ?? "N/A")</td>
+                    <td>@(usuario.ApellidosUsuario ?? "N/A")</td>
+                    <td>@(usuario.EmailUsuario ?? "N/A")</td>
+                </tr>
+
+}
+
+    </tbody>
+</table>

@@ -1,0 +1,291 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|c:\\users\\sebjo\\desktop\\login_asp_spring-main\\front_login\\front_login\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|solutionrelative:front_login\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|c:\\users\\sebjo\\desktop\\login_asp_spring-main\\front_login\\front_login\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|solutionrelative:front_login\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|c:\\users\\sebjo\\desktop\\login_asp_spring-main\\front_login\\front_login\\views\\usuarios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|solutionrelative:front_login\\views\\usuarios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|c:\\users\\sebjo\\desktop\\login_asp_spring-main\\front_login\\front_login\\views\\usuarios\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|solutionrelative:front_login\\views\\usuarios\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|c:\\users\\sebjo\\desktop\\login_asp_spring-main\\front_login\\front_login\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|solutionrelative:front_login\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|c:\\users\\sebjo\\desktop\\login_asp_spring-main\\front_login\\front_login\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|solutionrelative:front_login\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|c:\\users\\sebjo\\desktop\\login_asp_spring-main\\front_login\\front_login\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|solutionrelative:front_login\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|c:\\users\\sebjo\\desktop\\login_asp_spring-main\\front_login\\front_login\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|solutionrelative:front_login\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|c:\\users\\sebjo\\desktop\\login_asp_spring-main\\front_login\\front_login\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|solutionrelative:front_login\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|c:\\users\\sebjo\\desktop\\login_asp_spring-main\\front_login\\front_login\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|solutionrelative:front_login\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|c:\\users\\sebjo\\desktop\\login_asp_spring-main\\front_login\\front_login\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|solutionrelative:front_login\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|c:\\users\\sebjo\\desktop\\login_asp_spring-main\\front_login\\front_login\\models\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|solutionrelative:front_login\\models\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|c:\\users\\sebjo\\desktop\\login_asp_spring-main\\front_login\\front_login\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|solutionrelative:front_login\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|c:\\users\\sebjo\\desktop\\login_asp_spring-main\\front_login\\front_login\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|solutionrelative:front_login\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|c:\\users\\sebjo\\desktop\\login_asp_spring-main\\front_login\\front_login\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|solutionrelative:front_login\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|c:\\users\\sebjo\\desktop\\login_asp_spring-main\\front_login\\front_login\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|Front_Login\\Front_Login.csproj|solutionrelative:front_login\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Views\\Usuarios\\Index.cshtml",
+              "RelativeDocumentMoniker": "Front_Login\\Views\\Usuarios\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Views\\Usuarios\\Index.cshtml",
+              "RelativeToolTip": "Front_Login\\Views\\Usuarios\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T00:07:50.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Views\\Usuarios\\Create.cshtml",
+              "RelativeDocumentMoniker": "Front_Login\\Views\\Usuarios\\Create.cshtml",
+              "ToolTip": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Views\\Usuarios\\Create.cshtml",
+              "RelativeToolTip": "Front_Login\\Views\\Usuarios\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T00:03:46.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Front_Login\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Front_Login\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T00:03:22.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Front_Login\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Front_Login\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T00:03:20.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Front_Login\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Front_Login\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T22:19:49.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "Front_Login\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "Front_Login\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowBMAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T22:25:29.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Front_Login\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Front_Login\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T00:03:14.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Front_Login\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Front_Login\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T00:02:56.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Front_Login\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Models\\Usuario.cs",
+              "RelativeToolTip": "Front_Login\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T00:02:49.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Roles.cs",
+              "DocumentMoniker": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Models\\Roles.cs",
+              "RelativeDocumentMoniker": "Front_Login\\Models\\Roles.cs",
+              "ToolTip": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Models\\Roles.cs",
+              "RelativeToolTip": "Front_Login\\Models\\Roles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T00:02:46.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "Front_Login\\Models\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "Front_Login\\Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T00:02:43.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Front_Login\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Front_Login\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T00:01:45.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Front_Login\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Front_Login\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T22:41:03.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Views\\Login\\Index.cshtml",
+              "RelativeDocumentMoniker": "Front_Login\\Views\\Login\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Views\\Login\\Index.cshtml",
+              "RelativeToolTip": "Front_Login\\Views\\Login\\Index.cshtml",
+              "ViewState": "AgIAAB0BAAAAAAAAAAAAACYBAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T22:22:43.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "Front_Login\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "Front_Login\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T00:01:26.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Program.cs",
+              "RelativeDocumentMoniker": "Front_Login\\Program.cs",
+              "ToolTip": "C:\\Users\\sebjo\\Desktop\\Login_asp_spring-main\\Front_Login\\Front_Login\\Program.cs",
+              "RelativeToolTip": "Front_Login\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAwwCAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T22:32:42.979Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

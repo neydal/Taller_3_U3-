@@ -1,0 +1,41 @@
+﻿<Properties StartupConfiguration="{5F5B4BE0-0A26-428B-9BA3-CC21550B955F}|http">
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.ItemProperties.Front__Login PreferredExecutionTarget="/Applications/Microsoft Edge.app" />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.Workbench ActiveDocument="Front_Login/Controllers/UsuariosController.cs">
+    <Files>
+      <File FileName="Front_Login/Models/Usuario.cs" Line="5" Column="18" />
+      <File FileName="Front_Login/Models/Roles.cs" />
+      <File FileName="Front_Login/Views/Login/Index.cshtml" />
+      <File FileName="Front_Login/Controllers/LoginController.cs" />
+      <File FileName="Front_Login/Models/LoginRequest.cs" />
+      <File FileName="Front_Login/Program.cs" />
+      <File FileName="Front_Login/Views/Home/Index.cshtml" />
+      <File FileName="Front_Login/Controllers/HomeController.cs" />
+      <File FileName="Front_Login/Controllers/UsuariosController.cs" Line="106" Column="17" />
+      <File FileName="Front_Login/Views/Usuarios/Index.cshtml" Line="23" Column="1" />
+      <File FileName="Front_Login/Views/Shared/_Layout.cshtml" />
+      <File FileName="Front_Login/Views/Usuarios/Create.cshtml" Line="19" Column="27" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="Front_Login" expanded="True">
+            <Node name="Front_Login" expanded="True">
+              <Node name="Controllers" expanded="True" />
+              <Node name="Models" expanded="True" />
+              <Node name="Views" expanded="True">
+                <Node name="Usuarios" expanded="True" />
+              </Node>
+              <Node name="wwwroot" expanded="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+</Properties>
